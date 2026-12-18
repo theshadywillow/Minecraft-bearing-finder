@@ -91,7 +91,7 @@ function buildInputs(){
         <div><label for="z${i}">Z coordinate</label><input id="z${i}" type="number" step="any" value="${d.z}" placeholder="Z"></div>
       </div>
       <div class="anglehead"><label for="a${i}">Viewing angle</label><output class="angleval" id="av${i}">${d.a}°</output></div>
-      <input id="a${i}" type="range" min="-180" max="180" step="1" value="${d.a}">
+      <input id="a${i}" type="range" min="-180" max="180" step="0.1" value="${d.a}">
       <div class="scale"><span>−180° North</span><span>0° South</span><span>180° North</span></div>`;
     host.appendChild(el);
   }
