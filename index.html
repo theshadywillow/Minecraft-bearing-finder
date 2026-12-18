@@ -66,7 +66,7 @@ button{background:#263956;color:var(--text);border:1px solid #496486;border-radi
 
   <section class="card">
     <h2>Angle reference</h2>
-    <p class="note">Your requested convention is used: North = 180° (or −180°), East = −90°, South = 0°, West = 90°. In Minecraft terms, the direction vector for angle θ is X = −sin(θ), Z = cos(θ).</p>
+    <p class="note">Angles use the FangWindHUD convention: East = 0°, South = 90°, West = 180° (or −180°), North = −90°. Direction vector: X = cos(θ), Z = sin(θ).</p>
     <p class="note">A result is reported only when the two forward-facing rays meet. If the lines would meet behind either observation point, they are not a valid viewing-ray intersection.</p>
   </section>
 </main>
@@ -106,7 +106,7 @@ function getPoints(){
 }
 function direction(a){
   const r=a*Math.PI/180;
-  return {x:-Math.sin(r),z:Math.cos(r)};
+  return {x:Math.cos(r),z:Math.sin(r)};
 }
 function intersect(p,q){
   const u=direction(p.a),v=direction(q.a);
